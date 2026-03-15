@@ -11,7 +11,7 @@
 ---
 
 ## 🌍 Live Application
-**Access the live command center here:** [https://uroraforcasting.netlify.app](https://uroraforcasting.netlify.app)
+**Access the live command center here:** [https://auroraforcasting.netlify.app](https://auroraforcasting.netlify.app)
 
 ---
 
